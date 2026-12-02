@@ -1,0 +1,709 @@
+ <!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>NIKE - Loja Oficial</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         CABEÇALHO
+    ========================== -->
+
+    <header class="container cabecalho">
+
+        <h1>
+            <img src="img/logo_nike - Copia.png" alt="Nike">
+        </h1>
+
+        <p class="sacola">
+            Nenhum item na sacola de compras
+        </p>
+
+        <nav class="menu-opcoes">
+            <ul>
+                <li><a href="#">Sua Conta</a></li>
+                <li><a href="#">Lista de desejos</a></li>
+                <li><a href="#">Cartão Fidelidade</a></li>
+                <li><a href="Adilson/site1/sobre.html">Sobre</a></li>
+                <li><a href="#">Ajuda</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+    <!-- =========================
+         DESTAQUE / BUSCA
+    ========================== -->
+
+    <div class="container destaque">
+
+        <!-- BUSCA -->
+
+        <section class="busca">
+
+            <h2>Busca</h2>
+
+            <form>
+
+                <input
+                    type="search"
+                    placeholder="Digite o produto que procura"
+                    aria-label="Buscar produto"
+                >
+
+                <button type="submit">
+                    Buscar
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- DEPARTAMENTOS -->
+
+        <section class="menu-departamentos">
+
+            <h2>Departamentos</h2>
+
+            <nav>
+                <ul>
+
+                    <li>
+                        <a href="#">Blusas e Camisas</a>
+                        <ul>
+                            <li><a href-="#"> manga curta</a></li>
+                            <li><a href-="#"> Básica</a></li>
+                            <li><a href-="#"> manga curta</a></li>
+                            <li><a href="#">Camiseta estampada</a></li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        <a href="#">Calças</a>
+                        <ul>
+                            <li><a href="#">Calça jeans</a></li>
+                            <li><a href="#">Calça social</a></li>
+                            <li><a href="#">Calça pantalona</a></li>
+                            <li><a href="#">Calça legging</a></li>
+                            <li><a href="#">Calça cargo</a></li>
+
+                        </ul>
+                    </li>
+
+                    <li>
+                        <a href="#">Tênis</a>
+                        <ul>
+                            <li><a href="#">Tênis casual</a></li>
+                            <li><a href="#">Tênis esportivo</a></li>
+                            <li><a href="#">Tênis branco</a></li>
+                            <li><a href="#">Tênis preto</a></li>
+                            <li><a href="#">Tênis plataforma</a></li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        <a href="#">Vestidos</a>
+                        <ul>
+                            <li><a href="#">Vestido curto</a></li>
+                            <li><a href="#">Vestido longo</a></li>
+                            <li><a href="#">Vestido midi</a></li>
+                            <li><a href="#">Vestido floral</a></li>
+                            <li><a href="#">Vestido social</a></li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        <a href="#">Bolsas e Carteiras</a>
+                        <ul>
+                            <li><a href="#">Bolsa transversal</a></li>
+                            <li><a href="#">Bolsa de mão</a></li>
+                            <li><a href="#">Bolsa mochila</a></li>
+                            <li><a href="#">Carteira feminina</a></li>
+                            <li><a href="#">Carteira masculina</a></li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        <a href="#">Acessórios</a>
+                        <ul>
+                            <li><a href="#">Colares</a></li>
+                            <li><a href="#">Brincos</a></li>
+                            <li><a href="#">Pulseiras</a></li>
+                            <li><a href="#">Relógios</a></li>
+                            <li><a href="#">Óculos de sol</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </nav>
+
+        </section>
+
+
+        <!-- BANNER -->
+
+        <section class="banner-destaque">
+
+            <div class="slideshow">
+
+                <img
+                    src="img/loja nike oficial 2.jpg"
+                    alt="Loja Nike"
+                >
+
+                <img
+                    src="img/images (1).jfif"
+                    alt="Nike"
+                >
+
+                <img
+                    src="img/loja nike oficial.jpg"
+                    alt="Produtos Nike"
+                >
+
+            </div>
+
+        </section>
+
+    </div>
+
+
+    <!-- =========================
+         PRODUTOS
+    ========================== -->
+
+    <main class="container paineis">
+
+
+        <!-- =========================
+             NOVIDADES
+        ========================== -->
+
+        <section class="painel novidades">
+
+            <h2>Novidades e Produtos</h2>
+
+            <ol>
+
+
+                <!-- PRODUTO 1 -->
+
+                <li>
+                    <a href="produto1.html">
+                        <figure>
+                            <img
+                                src="img/images (2).jfif"
+                                alt="Tênis Nike branco e preto"
+                            >
+                
+                            <figcaption>
+                                Tênis Nike por R$ 129,90
+                            </figcaption>
+                        </figure>
+                    </a>
+                
+                    <div class="cores-produto">
+                        <button type="button"
+                            class="cor-produto cor-preta selecionada"
+                            aria-label="Preto"
+                            aria-pressed="true"
+                            onclick="mudarCor(this, 'Preto')">
+                        </button>
+                
+                        <button type="button"
+                            class="cor-produto cor-azul"
+                            aria-label="Azul"
+                            aria-pressed="false"
+                            onclick="mudarCor(this, 'Azul')">
+                        </button>
+                
+                        <button type="button"
+                            class="cor-produto cor-vermelha"
+                            aria-label="Vermelho"
+                            aria-pressed="false"
+                            onclick="mudarCor(this, 'Vermelho')">
+                        </button>
+                
+                        <button type="button"
+                            class="cor-produto cor-branca"
+                            aria-label="Branco"
+                            aria-pressed="false"
+                            onclick="mudarCor(this, 'Branco')">
+                        </button>
+                    </div>
+                
+                    <span class="nome-cor">Cor selecionada: Preto</span>
+                </li>
+                
+
+                <!-- PRODUTO 2 -->
+
+                <li>
+
+                    <a href="produto2.html">
+
+                        <figure>
+
+                            <img
+                                src="img/camisa baby look.jpg"
+                                alt="Camiseta Baby Look branca"
+                            >
+
+                            <figcaption>
+                                Camiseta Baby Look por R$ 64,90
+                            </figcaption>
+
+                        </figure>
+
+                    </a>
+
+                </li>
+
+
+                <!-- PRODUTO 3 -->
+
+                <li>
+
+                    <a href="produto3.html">
+
+                        <figure>
+
+                            <img
+                                src="img/camisa do corinthians.jpg"
+                                alt="Camisa xadrez do Corinthians"
+                            >
+
+                            <figcaption>
+                                Camisa Xadrez por R$ 39,90
+                            </figcaption>
+
+                        </figure>
+
+                    </a>
+
+                </li>
+
+
+                <!-- PRODUTO 4 -->
+
+                <li>
+
+                    <a href="produto4.html">
+
+                        <figure>
+
+                            <img
+                                src="img/jaqueta de inverno.jpg"
+                                alt="Jaqueta de inverno"
+                            >
+
+                            <figcaption>
+                                Jaqueta de Inverno por R$ 254,90
+                            </figcaption>
+
+                        </figure>
+
+                    </a>
+
+                </li>
+
+
+                <!-- PRODUTO 5 -->
+
+                <li>
+
+                    <a href="produto5.html">
+
+                        <figure>
+
+                            <img
+                                src="img/regata fitness.jpg"
+                                alt="Regata fitness"
+                            >
+
+                            <figcaption>
+                                Regata Fitness por R$ 19,90
+                            </figcaption>
+
+                        </figure>
+
+                    </a>
+
+                </li>
+
+
+                <!-- PRODUTO 6 -->
+
+                <li>
+
+                    <a href="produto6.html">
+
+                        <figure>
+
+                            <img
+                                src="img/camisa nike 2"
+                                alt="Regata básica"
+                            >
+
+                            <figcaption>
+                                Regata Básica por R$ 24,90
+                            </figcaption>
+
+                        </figure>
+
+                    </a>
+
+                </li>
+
+            </ol>
+
+        </section>
+
+
+        <!-- =========================
+             MAIS VENDIDOS
+        ========================== -->
+
+        <section class="painel mais-vendidos">
+
+            <h2>Mais Vendidos</h2>
+
+            <ol>
+
+
+                <!-- PRODUTO 7 -->
+
+                <li>
+
+                    <a href="produto7.html">
+
+                        <figure>
+
+                            <img
+                                src="img/camisa gola V.jpg"
+                                alt="Camiseta Gola V"
+                            >
+
+                            <figcaption>
+                                Camiseta Gola V por R$ 19,90
+                            </figcaption>
+
+                        </figure>
+
+                    </a>
+
+                </li>
+
+
+                <!-- PRODUTO 8 -->
+
+                <li>
+
+                    <a href="produto8.html">
+
+                        <figure>
+
+                            <img
+                                src="img/camisa gola careca.jpg"
+                                alt="Camiseta Gola Careca"
+                            >
+
+                            <figcaption>
+                                Camiseta Gola Careca por R$ 24,90
+                            </figcaption>
+
+                        </figure>
+
+                    </a>
+
+                </li>
+
+
+                <!-- PRODUTO 9 -->
+
+                <li>
+
+                    <a href="produto9.html">
+
+                        <figure>
+
+                            <img
+                                src="img/camisa nike 3.jpg"
+                                alt="Camisa Xadrez"
+                            >
+
+                            <figcaption>
+                                Camisa Xadrez por R$ 44,90
+                            </figcaption>
+
+                        </figure>
+
+                    </a>
+
+                </li>
+
+
+                <!-- PRODUTO 10 -->
+
+                <li>
+
+                    <a href="produto10.html">
+
+                        <figure>
+
+                            <img
+                                src="img/camiseta baby look manga longa.jpg"
+                                alt="Camiseta Baby Look Manga Longa"
+                            >
+
+                            <figcaption>
+                                Camiseta Baby Look Manga Longa por R$ 29,90
+                            </figcaption>
+
+                        </figure>
+
+                    </a>
+
+                </li>
+
+
+                <!-- PRODUTO 11 -->
+
+                <li>
+
+                    <a href="produto11.html">
+
+                        <figure>
+
+                            <img
+                                src="img/Short de Moletom.jpg"
+                                alt="Short de Moletom"
+                            >
+
+                            <figcaption>
+                                Short de Moletom por R$ 39,90
+                            </figcaption>
+
+                        </figure>
+
+                    </a>
+
+                </li>
+
+
+                <!-- PRODUTO 12 -->
+
+                <li>
+
+                    <a href="produto12.html">
+
+                        <figure>
+
+                            <img
+                                src="img/Camisa Crepe de Seda.jpg"
+                                alt="Camisa Crepe de Seda"
+                            >
+
+                            <figcaption>
+                                Camisa Crepe de Seda por R$ 59,90
+                            </figcaption>
+
+                        </figure>
+
+                    </a>
+
+                </li>
+
+            </ol>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         RODAPÉ
+    ========================== -->
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+
+            <!-- MARCA -->
+
+            <div class="footer-brand">
+
+                <img
+                    src="img/logonike2.jpg"
+                    alt="Nike"
+                    class="logo"
+                >
+
+                <p>
+                    Encontre produtos esportivos, roupas e
+                    acessórios para acompanhar todos os
+                    seus momentos.
+                </p>
+
+
+                <div class="socials">
+
+                    <a
+                        href="#"
+                        aria-label="Instagram"
+                    >
+                        Instagram
+                    </a>
+
+                    <a
+                        href="#"
+                        aria-label="Facebook"
+                    >
+                        Facebook
+                    </a>
+
+                    <a
+                        href="#"
+                        aria-label="Twitter"
+                    >
+                        Twitter
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUTOS -->
+
+            <div class="footer-column">
+
+                <h3>Produtos</h3>
+
+                <a href="#">Tênis</a>
+
+                <a href="#">Roupas</a>
+
+                <a href="#">Regatas</a>
+
+                <a href="#">Jaquetas</a>
+
+                <a href="#">Acessórios</a>
+
+            </div>
+
+
+            <!-- AJUDA -->
+
+            <div class="footer-column">
+
+                <h3>Ajuda</h3>
+
+                <a href="#">
+                    Atendimento
+                </a>
+
+                <a href="#">
+                    Entrega
+                </a>
+
+                <a href="#">
+                    Trocas e devoluções
+                </a>
+
+                <a href="#">
+                    Formas de pagamento
+                </a>
+
+                <a href="#">
+                    FAQ
+                </a>
+
+            </div>
+
+
+            <!-- SOBRE -->
+
+            <div class="footer-column">
+
+                <h3>Sobre</h3>
+
+                <a href="#">
+                    Sobre nós
+                </a>
+
+                <a href="#">
+                    Lojas
+                </a>
+
+                <a href="#">
+                    Carreiras
+                </a>
+
+                <a href="#">
+                    Contato
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- COPYRIGHT -->
+
+        <div class="footer-bottom">
+
+            <span>
+                © 2026 Nike. Todos os direitos reservados.
+            </span>
+
+            <div>
+
+                <a href="#">
+                    Privacidade
+                </a>
+
+                <a href="#">
+                    Termos de uso
+                </a>
+
+                <a href="#">
+                    Cookies
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script>
+        function mudarCor(botao, cor) {
+            const produto = botao.closest("li");
+            const botoes = produto.querySelectorAll(".cor-produto");
+            const nome = produto.querySelector(".nome-cor");
+        
+            botoes.forEach(function(item) {
+                item.classList.remove("selecionada");
+                item.setAttribute("aria-pressed", "false");
+            });
+        
+            botao.classList.add("selecionada");
+            botao.setAttribute("aria-pressed", "true");
+        
+            nome.textContent = "Cor selecionada: " + cor;
+        }
+        </script>
+</body>
+
+</html>

@@ -1,0 +1,721 @@
+/* =========================================
+   RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffffff;
+    color: #333333;
+    font-family: "Lucida Sans Unicode", "Lucida Grande", Arial, sans-serif;
+    line-height: 1.5;
+}
+
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.container {
+    width: 1000px;
+    max-width: 95%;
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+header {
+    position: relative;
+    min-height: 120px;
+    padding: 20px 0;
+    border-bottom: 2px solid #111;
+}
+
+header h1 img {
+    max-width: 180px;
+    height: auto;
+}
+
+
+/* =========================================
+   SACOLA
+========================================= */
+
+.sacola {
+    position: absolute;
+    top: 15px;
+    right: 0;
+
+    width: 200px;
+    min-height: 45px;
+
+    background-image: url("../img/sacola.png");
+    background-repeat: no-repeat;
+    background-position: right center;
+    background-size: 32px;
+
+    padding: 8px 42px 8px 5px;
+
+    color: #333;
+    font-size: 14px;
+    text-align: right;
+
+    border-bottom: 1px solid #ddd;
+}
+
+
+/* =========================================
+   MENU SUPERIOR
+========================================= */
+
+.menu-opcoes {
+    position: absolute;
+    right: 0;
+    bottom: 10px;
+}
+
+.menu-opcoes ul {
+    list-style: none;
+    font-size: 14px;
+}
+
+.menu-opcoes ul li {
+    display: inline-block;
+    margin-left: 18px;
+}
+
+.menu-opcoes a {
+    color: #222;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.menu-opcoes a:hover {
+    color: #c51a1a;
+}
+
+
+/* =========================================
+   ÁREA DE DESTAQUE
+========================================= */
+
+.destaque {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+
+/* =========================================
+   BUSCA
+========================================= */
+
+.busca {
+    width: 230px;
+    background-color: #c51a1a;
+    color: #ffffff;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.busca h2 {
+    margin-bottom: 10px;
+    font-size: 18px;
+    text-transform: uppercase;
+}
+
+.busca form {
+    display: flex;
+    gap: 5px;
+}
+
+.busca input[type="search"] {
+    width: 100%;
+    height: 35px;
+
+    padding: 5px 8px;
+
+    border: none;
+    border-radius: 4px;
+
+    outline: none;
+}
+
+.busca button {
+    height: 35px;
+
+    padding: 0 10px;
+
+    background-color: #111;
+    color: #fff;
+
+    border: none;
+    border-radius: 4px;
+
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.busca button:hover {
+    background-color: #333;
+}
+
+
+/* =========================================
+   MENU DEPARTAMENTOS
+========================================= */
+
+.menu-departamentos {
+    width: 230px;
+
+    background-color: #000000;
+    color: #ffffff;
+
+    padding: 10px;
+
+    border-radius: 5px;
+
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.menu-departamentos h2 {
+    margin-bottom: 10px;
+
+    font-size: 18px;
+    text-transform: uppercase;
+}
+
+.menu-departamentos ul {
+    list-style: none;
+}
+
+.menu-departamentos li {
+    background-color: #ffffff;
+
+    margin-bottom: 2px;
+    padding: 8px 10px;
+
+    border-radius: 3px;
+
+    transition: all 0.3s ease;
+}
+
+.menu-departamentos li:hover {
+    background-color: #111;
+    transform: translateX(3px);
+}
+
+.menu-departamentos a {
+    display: block;
+
+    color: #333333;
+
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.menu-departamentos li:hover a {
+    color: #ffffff;
+}
+
+.slideshow {
+    width: 500px;
+    height: 300px;
+    position: relative;
+    overflow: hidden;
+}
+
+.slideshow img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    opacity: 0;
+    animation: trocar 9s infinite;
+}
+
+/* Cada imagem aparece em um momento diferente */
+.slideshow img:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.slideshow img:nth-child(2) {
+    animation-delay: 3s;
+}
+
+.slideshow img:nth-child(3) {
+    animation-delay: 6s;
+}
+
+@keyframes trocar {
+    0% {
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    30% {
+        opacity: 1;
+    }
+
+    40% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}
+.menu-opcoes a:hover {
+    color: #000000;
+}
+
+.menu-opcoes a:active {
+    color: #c51a1a;
+}
+
+.menu-departamentos li ul {
+    display: none;
+}
+
+.menu-departamentos li:hover ul {
+    display: block;
+}
+
+.menu-departamentos ul ul li {
+    background-color: #DCDCDC;
+}
+
+.menu-departamentos li li a:before {
+    content: ' ';
+}
+
+.menu-departamentos li li a:before {
+    content: '\272A';
+    padding-right: 3px;
+}
+
+.painel h2:before {
+    content: '\2756';
+    padding-right: 5px;
+    opacity: 0.4;
+}
+
+/* =========================================
+   BANNER
+========================================= */
+
+.banner-destaque {
+    flex: 1;
+    min-height: 250px;
+
+    background-color: #f5f5f5;
+
+    border-radius: 5px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+}
+
+.banner-destaque figure {
+    width: 100%;
+    text-align: center;
+}
+
+.banner-destaque img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   PAINÉIS DE PRODUTOS
+========================================= */
+
+.paineis {
+    display: flex;
+    gap: 20px;
+
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.painel {
+    flex: 1;
+
+    padding: 15px;
+
+    border-radius: 8px;
+
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+
+.painel ol {
+    list-style: none;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+
+/* =========================================
+   TÍTULOS DOS PAINÉIS
+========================================= */
+
+.painel h2 {
+    margin-bottom: 15px;
+
+    font-size: 22px;
+    font-weight: bold;
+
+    text-transform: uppercase;
+
+    border-bottom: 2px solid rgba(0, 0, 0, 0.15);
+
+    padding-bottom: 8px;
+}
+
+
+/* =========================================
+   NOVIDADES
+========================================= */
+
+.novidades {
+    background-color: #e5e5e5;
+}
+
+
+/* =========================================
+   MAIS VENDIDOS
+========================================= */
+
+.mais-vendidos {
+    background-color: #e5e5e5;
+}
+
+
+/* =========================================
+   PRODUTOS
+========================================= */
+
+.painel li {
+    min-width: 0;
+
+    background-color: #ffffff;
+
+    padding: 8px;
+
+    border-radius: 6px;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.painel li:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.18);
+}
+
+.painel figure {
+    margin: 0;
+    text-align: center;
+}
+
+.painel img {
+    display: block;
+
+    width: 100%;
+    max-width: 140px;
+
+    height: 140px;
+
+    object-fit: contain;
+
+    margin: 0 auto 8px;
+}
+
+.painel figcaption {
+    min-height: 42px;
+
+    color: #333;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    line-height: 1.3;
+}
+
+.painel a {
+    color: #333333;
+
+    text-decoration: none;
+}
+
+
+/* =========================================
+   EFEITO NOS PRODUTOS
+========================================= */
+
+.painel a:hover {
+    color: #c51a1a;
+}
+
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 800px) {
+
+    header {
+        min-height: 170px;
+        text-align: center;
+    }
+
+    header h1 img {
+        max-width: 150px;
+    }
+
+    .sacola {
+        position: relative;
+
+        top: auto;
+        right: auto;
+
+        margin: 10px auto;
+
+        text-align: center;
+    }
+
+    .menu-opcoes {
+        position: relative;
+
+        right: auto;
+        bottom: auto;
+
+        margin-top: 10px;
+    }
+
+    .menu-opcoes ul li {
+        margin: 5px;
+    }
+
+    .destaque {
+        flex-direction: column;
+    }
+
+    .busca,
+    .menu-departamentos {
+        width: 100%;
+    }
+
+    .banner-destaque {
+        width: 100%;
+        min-height: 200px;
+    }
+
+    .paineis {
+        flex-direction: column;
+    }
+
+    .painel {
+        width: 100%;
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    .painel ol {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .painel h2 {
+        font-size: 18px;
+    }
+
+    .painel img {
+        height: 120px;
+    }
+
+    .painel figcaption {
+        font-size: 12px;
+    }
+
+    .menu-opcoes ul li {
+        display: block;
+
+        margin: 5px 0;
+    }
+}
+/* RODAPE*/
+.footer {
+    background: #111;
+    color: #fff;
+    margin-top: 70px;
+    padding: 55px 7% 20px;
+  }
+  
+  .footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+  
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 60px;
+  }
+  
+  .footer-brand {
+    max-width: 330px;
+  }
+  
+  .footer-logo {
+    width: 75px;
+    height: auto;
+    margin-bottom: 20px;
+  
+    /* Deixa o logo branco caso seja preto */
+    filter: brightness(0) invert(1);
+  }
+  
+  .footer-brand p {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+  }
+  
+  .footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+  }
+  
+  .footer-column h3 {
+    font-size: 15px;
+    margin: 0 0 8px;
+    font-weight: 700;
+  }
+  
+  .footer-column a,
+  .footer-bottom a {
+    color: #999;
+    text-decoration: none;
+    font-size: 14px;
+  
+    transition:
+      color 0.2s ease,
+      transform 0.2s ease;
+  }
+  
+  .footer-column a:hover,
+  .footer-bottom a:hover {
+    color: #fff;
+  }
+  
+  .socials {
+    display: flex;
+    gap: 18px;
+  }
+  
+  .socials a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+  }
+  
+  .socials a:hover {
+    color: #aaa;
+  }
+  
+  .footer-bottom {
+    max-width: 1200px;
+    margin: 45px auto 0;
+    padding-top: 20px;
+  
+    border-top: 1px solid #2d2d2d;
+  
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  
+    color: #777;
+    font-size: 12px;
+  }
+  
+  .footer-bottom div {
+    display: flex;
+    gap: 25px;
+  }
+  
+  /* RESPONSIVO */
+  @media (max-width: 768px) {
+    .footer {
+      padding: 40px 25px 20px;
+    }
+  
+    .footer-container {
+      grid-template-columns: 1fr 1fr;
+      gap: 40px 25px;
+    }
+  
+    .footer-brand {
+      grid-column: 1 / -1;
+      max-width: 100%;
+    }
+  
+    .footer-bottom {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 15px;
+    }
+  
+    .footer-bottom div {
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .footer-container {
+      grid-template-columns: 1fr;
+    }
+  
+    .footer-brand {
+      grid-column: auto;
+    }
+  }
+  /* =========================================
+   logo do Rodape
+========================================= */
+.logo {
+    width: 100px;
+    height: auto;
+}
+
+

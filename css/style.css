@@ -1,0 +1,30 @@
+ul li{
+display: inline;}
+
+.menu-opcoes ul li{
+display:inline;
+margin-left:20px;
+}
+.sacola{
+padding-top:8px;
+}
+
+.container{
+margin:0auto;
+width:940px;
+}
+.logotipo{
+position:relative;
+top:20px;
+heft:50px;}
+ 
+.quadrado�{
+����background-color:�green;
+����height:�200px;
+����width:�200px;
+}
+.absoluto�{
+����position:�absolute;
+����top:�20px;
+����right:�30px;
+}
